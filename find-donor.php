@@ -29,8 +29,8 @@ class script{
 
         public function __construct(){
 
-                $server = "mysqldb";
-                $user = "root";
+                $server = "dbmysql.cx006wowa6st.us-east-2.rds.amazonaws.com";
+                $user = "admin";
                 $pass = "admin123";
                 $db = "customers";
 
